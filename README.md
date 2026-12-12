@@ -20,6 +20,7 @@ A fast photo viewer and culling tool for Windows, made for Nikon NEF, DNG and JP
   - The folder names `_picks`, `_rejected` and `_export` can be changed in Settings.
 - **Bursts and the filmstrip.** Photos taken within a second of each other are one stack in the filmstrip. `Ctrl+→` jumps past a burst, and coming back lands on the frame you last looked at. Drag the filmstrip or turn the wheel over it to look through the folder without changing the photo.
 - **RAW+JPG pairs.** A NEF and a JPG with the same name are one photo. `J` switches between the two files at the same zoom and spot. Picking, rating and rotating apply to both.
+- **Your exports on their own.** Open a JPG you exported from Lightroom next to its NEFs, and Flick shows only the exported JPGs. **Show all files** in the bottom bar shows the rest, and **3 exported** there takes you back to the exports.
 - **Where the camera focused.** `Z` shows the focus point recorded in a Nikon NEF, on Z cameras and Live View exactly, on D780 and D5500 viewfinder grids too.
 - **Progress per folder.** "312 / 500 reviewed" in the bottom bar, and a "Next unreviewed" link that takes you to the next photo you haven't looked at.
 - **Other images too.** PNG, WebP, BMP and GIF files (a GIF's first frame) open, and can be picked and rejected like photos.
@@ -32,8 +33,8 @@ A fast photo viewer and culling tool for Windows, made for Nikon NEF, DNG and JP
 
 Get the latest version from the [Releases page](https://github.com/plevko/flick/releases/latest). There are two packages:
 
-- **Installer** (`Flick-Setup-0.9.2.exe`, about 33 MB): installs for your user without admin rights, or for all users if you choose. It can add Flick to "Open with" for NEF, DNG, GPR, JPG, PNG, WebP, BMP and GIF files. To open photos with Flick on double-click, choose it in **Windows Settings → Apps → Default apps → Flick**.
-- **Portable** (`Flick-0.9.2-portable.zip`, about 48 MB): unzip anywhere, a USB stick works, and run `Flick\flick.exe`. Its settings stay in its own folder, and it changes nothing in Windows.
+- **Installer** (`Flick-Setup-0.9.3.exe`, about 33 MB): installs for your user without admin rights, or for all users if you choose. It can add Flick to "Open with" for NEF, DNG, GPR, JPG, PNG, WebP, BMP and GIF files. To open photos with Flick on double-click, choose it in **Windows Settings → Apps → Default apps → Flick**.
+- **Portable** (`Flick-0.9.3-portable.zip`, about 48 MB): unzip anywhere, a USB stick works, and run `Flick\flick.exe`. Its settings stay in its own folder, and it changes nothing in Windows.
 
 **"Windows protected your PC":** Flick isn't signed with a paid code-signing certificate, so Windows SmartScreen warns about it at first. Click **More info**, then **Run anyway**. Each release lists the SHA-256 checksums of both packages and a VirusTotal scan, so you can check the file you downloaded.
 
